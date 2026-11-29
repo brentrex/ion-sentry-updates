@@ -3,6 +3,22 @@
     <channel>
         <title>Ion Sentry</title>
         <item>
+            <title>Ion Sentry 2.0.26</title>
+            <pubDate>Sun, 29 Nov 2026 16:36:43 -0500</pubDate>
+            <sparkle:version>26</sparkle:version>
+            <sparkle:shortVersionString>2.0.26</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>13.5</sparkle:minimumSystemVersion>
+            <sparkle:releaseNotesLink>https://updates.brentrex.com/downloads/IonSentry-2.0.26.html</sparkle:releaseNotesLink>
+            <enclosure url="https://updates.brentrex.com/downloads/IonSentry-2.0.26.zip" length="2937502" type="application/octet-stream" sparkle:edSignature="WaeYYYRN+f+dzIHl+NPh7C/bUf9MAzkqie/E9izrgDnNZXHip3uI81lUpAvZoIFNXgUvjWlhAv3YlDWxNQrZBw=="/>
+            <sparkle:deltas>
+                <enclosure url="https://updates.brentrex.com/downloads/Ion%20Sentry26-25.delta" sparkle:deltaFrom="25" length="146374" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="4I4Jsogzd9FeRmtjaew2dfEpCl7xtEyjORTPOzz0avlr5vamSl03BqeGUURQN+tPA7ViNAyRiiIJy3fJPNEZCg=="/>
+                <enclosure url="https://updates.brentrex.com/downloads/Ion%20Sentry26-23.delta" sparkle:deltaFrom="23" length="538286" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="57m4OFg2ujo7H1kRsd3ASzU64aUqcAUgH0qBgU/Y5+fxHvOsa+DCbOUF1PpBZHAM5JNuM72Q2zXOrmY9Y47ADQ=="/>
+                <enclosure url="https://updates.brentrex.com/downloads/Ion%20Sentry26-22.delta" sparkle:deltaFrom="22" length="537154" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="pq3Q5MvLr/qwz6UcAgTEB0syoB04t8Hjf/OuyH7if3Ndofnw464nsccfhiZ9XaYd4RQt69OsVnf/jfi6Zzw6Ag=="/>
+                <enclosure url="https://updates.brentrex.com/downloads/Ion%20Sentry26-21.delta" sparkle:deltaFrom="21" length="537954" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="/nqJk7+13TmqPOH7GZ1t1x+ZV5th90hpeonR0A03qg/CwmLe6iubZuDabJN6JIeuiy5fbqIYOkIF3AjUM+8eAA=="/>
+                <enclosure url="https://updates.brentrex.com/downloads/Ion%20Sentry26-20.delta" sparkle:deltaFrom="20" length="563974" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="ymfUbUNI7rLsogjI0HH/jh9NyQsUjskij0aF6dZ1Pf1TP8AzrjSO2zOTeJfdbKWyEIEKpvAOe61vPoeyNdiIBA=="/>
+            </sparkle:deltas>
+        </item>
+        <item>
             <title>Ion Sentry 2.0.25</title>
             <pubDate>Sun, 29 Nov 2026 16:26:36 -0500</pubDate>
             <sparkle:version>25</sparkle:version>
@@ -29,19 +45,6 @@
                 <enclosure url="https://updates.brentrex.com/downloads/Ion%20Sentry23-22.delta" sparkle:deltaFrom="22" length="37982" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="Oc0OqxESgVYiATsh6V3fCqwxqacScJpC03qttdWkC1+oUyA5WGGDLlEdA7u3WlFLl50YzUoXjBmNE4XbkrqTDA=="/>
                 <enclosure url="https://updates.brentrex.com/downloads/Ion%20Sentry23-21.delta" sparkle:deltaFrom="21" length="73822" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="eh1Ezd/3nv9PPV/8X8mikMqAG658XEzhGvcDrD7pHqxBX9oDDhFmqjJ8Howi1SjelpdtOu+I8lZCClLdhne4BQ=="/>
                 <enclosure url="https://updates.brentrex.com/downloads/Ion%20Sentry23-20.delta" sparkle:deltaFrom="20" length="207946" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="0sqOVGWSSztwaR0WhQCfn5VdRaLyMRhtQTYjNyvA5Ssf/8FHDGiHanFj8LlUEf82czNzRDtlGkZGTg1rrqVvBQ=="/>
-            </sparkle:deltas>
-        </item>
-        <item>
-            <title>Ion Sentry 2.0.22</title>
-            <pubDate>Sun, 29 Nov 2026 09:10:05 -0500</pubDate>
-            <sparkle:version>22</sparkle:version>
-            <sparkle:shortVersionString>2.0.22</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>13.5</sparkle:minimumSystemVersion>
-            <sparkle:releaseNotesLink>https://updates.brentrex.com/downloads/IonSentry-2.0.22.html</sparkle:releaseNotesLink>
-            <enclosure url="https://updates.brentrex.com/downloads/IonSentry-2.0.22.zip" length="2863128" type="application/octet-stream" sparkle:edSignature="RlSKfzVkuj+YFvzyMKlzAV5AQzIqPxecJNLhlPoa5i5c28o8gwbl0GHN+pvI0YfHxDRywpA1woH08Egpg6EVBQ=="/>
-            <sparkle:deltas>
-                <enclosure url="https://updates.brentrex.com/downloads/Ion%20Sentry22-21.delta" sparkle:deltaFrom="21" length="65930" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="xvLNHlk5hEV6LTL0AIRC3p/SXkZqj7+kbiXxvpLq4wR8bi/Ifw4u/wVnDjcYpDBl+d9QE9K87/sLg07qSteVDg=="/>
-                <enclosure url="https://updates.brentrex.com/downloads/Ion%20Sentry22-20.delta" sparkle:deltaFrom="20" length="207262" type="application/octet-stream" sparkle:deltaFromSparkleExecutableSize="974464" sparkle:deltaFromSparkleLocales="de,he,ar,el,ja,fa,uk" sparkle:edSignature="lXzzgr4gnpiAKxma57cJqlWVc6JCrNGoRyAVJr6GFhe//XE7LtEkTzouJA7BE9V6JiPoJ7/sid/FdalMeSZ1Dw=="/>
             </sparkle:deltas>
         </item>
     </channel>
